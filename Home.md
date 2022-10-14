@@ -3,11 +3,11 @@ Welcome to the fleece wiki! yay
 Path A: Code that runs on the client
 
 1. let's talk to amazon- how many lambda workers can I run?
-   a. bring in tls from stagecast
-   b. bring in http support classes from proleptic
-   c.-1 use the SHA-256 from ssl to make a SHA-256 function
-   c. do the amazon request signing properly
-   d. make the damn api call
+   - bring in tls from stagecast
+   - bring in http support classes from proleptic
+   - use the SHA-256 from ssl to make a SHA-256 function
+   - do the amazon request signing properly
+   - make the damn api call
 2. invoke the lambda function
 3. create a lambda function
 
