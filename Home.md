@@ -9,7 +9,7 @@ Path A: Code that runs on the client
    - use the SHA-256 from ssl to make a SHA-256 function (by beginning of hackathon on Friday)
    - do the amazon request signing properly (during hackathon)
    - make the damn api call (by end of hackathon)
-2. invoke the lambda function (program that invokes a really simple lambda, and start timing it)
+2. invoke the lambda function (program that invokes a really simple lambda, and start timing it- thanksgiving)
 3. create a lambda function
 
 Path B: Code that runs on the lambda worker
