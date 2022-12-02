@@ -11,6 +11,7 @@ Path A: Code that runs on the client
    - make the damn api call (by end of hackathon)
 2. invoke the lambda function (program that invokes a really simple lambda, and start timing it- thanksgiving)
 3. create a lambda function locally
+4. run the function that was created locally
 
 Path B: Code that runs on the lambda worker
 
